@@ -129,6 +129,7 @@ Feel free to ⭐ star and fork this repository to keep up with the latest advanc
 
 ## 🚀 Policy Optimization  
 
+- **"Learning from the Self-future: On-policy Self-distillation for dLLMs"** - Luo et al. (2026) [[Paper](https://arxiv.org/abs/2606.18195)] [[Code](https://github.com/xingzhejun/d-opsd-code)]
 - **"Decision Transformer: Reinforcement Learning via Sequence Modeling"** - Chen et al. (2021) [[Paper](https://arxiv.org/abs/2106.01345)]  
 - **"Offline RL with LLMs as Generalist Memory"** - Tian et al. (2023) [[Paper](https://arxiv.org/abs/2302.02096)]  
 
